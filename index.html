@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 5. Science and Technology — Vocabulary Lesson</title>
+<style>
+  :root{
+    --orange:#e8743b; --orange-soft:#fbe3d3; --blue:#2f6fa8; --blue-soft:#d8e9f6;
+    --green:#2e8b57; --green-soft:#d9f2e3; --red:#c0392b; --red-soft:#f8dcd8;
+    --yellow-soft:#fff6c9; --ink:#22303c; --muted:#6b7a88; --bg:#f6f3ee; --card:#ffffff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:19px;line-height:1.45}
+  header{background:linear-gradient(90deg,var(--orange),#f0a06c);color:#fff;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;position:sticky;top:0;z-index:5}
+  header h1{font-size:20px;margin:0;font-weight:700}
+  .progress{font-size:15px;opacity:.95;white-space:nowrap}
+  nav.dots{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:10px 16px;background:#fff;border-bottom:1px solid #e6e0d8}
+  nav.dots button{border:none;background:#eee7de;color:var(--ink);border-radius:20px;padding:5px 12px;font-size:14px;cursor:pointer}
+  nav.dots button.vocab{background:var(--orange-soft)}
+  nav.dots button.ex{background:var(--blue-soft)}
+  nav.dots button.active{background:var(--ink);color:#fff}
+  main{max-width:1100px;margin:0 auto;padding:22px 20px 110px}
+  .slide{display:none;animation:fade .25s ease}
+  .slide.active{display:block}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .tag{display:inline-block;font-size:14px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:3px 10px;border-radius:6px;margin-bottom:8px}
+  .tag.v{background:var(--orange-soft);color:#a4461a}
+  .tag.e{background:var(--blue-soft);color:var(--blue)}
+  h2{margin:4px 0 6px;font-size:30px}
+  .task{font-size:18px;color:var(--muted);margin:0 0 18px;font-style:italic}
+  .grid{display:grid;gap:14px}
+  .g2{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+  .g3{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+  .card{background:var(--card);border-radius:12px;padding:14px 16px;box-shadow:0 2px 6px rgba(0,0,0,.06);border-left:5px solid var(--orange);cursor:pointer;transition:transform .15s}
+  .card:hover{transform:translateY(-2px)}
+  .card .w{font-weight:700;font-size:21px;color:var(--ink)}
+  .card .d{font-size:16px;color:var(--muted);margin-top:4px}
+  .card .ua{margin-top:8px;font-size:17px;color:var(--orange);font-weight:600;display:none}
+  .card.show .ua, body.all-ua .card .ua{display:block}
+  .card .hint{font-size:12px;color:#b0a597;margin-top:6px}
+  body.all-ua .card .hint, .card.show .hint{display:none}
+  .card.blue{border-left-color:var(--blue)}
+  .card.blue .ua{color:var(--blue)}
+  .card.green{border-left-color:var(--green)}
+  .card.green .ua{color:var(--green)}
+  .toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 16px}
+  .btn{border:none;border-radius:8px;padding:10px 18px;font-size:17px;cursor:pointer;font-weight:600}
+  .btn.primary{background:var(--blue);color:#fff}
+  .btn.ghost{background:#fff;color:var(--ink);border:1px solid #d6cfc5}
+  .btn.warn{background:var(--orange);color:#fff}
+  .btn:hover{filter:brightness(1.07)}
+  .colloc{display:grid;grid-template-columns:170px 1fr;gap:0;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+  .colloc > div{padding:12px 16px;border-bottom:1px solid #eee}
+  .colloc .k{background:var(--yellow-soft);font-weight:700;font-size:21px}
+  .colloc .k, .colloc .v{cursor:pointer}
+  .colloc .ua{color:var(--orange);font-size:16px;font-weight:600;display:none}
+  .colloc .hint{font-size:12px;color:#b0a597;margin-top:4px}
+  .colloc .v.show .ua, body.all-ua .colloc .ua{display:block}
+  .colloc .v.show .hint, body.all-ua .colloc .hint{display:none}
+  .wb-group h3{margin:18px 0 8px;font-size:20px;color:var(--blue)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{background:#fff;border-radius:20px;padding:6px 14px;box-shadow:0 1px 4px rgba(0,0,0,.07);font-size:18px;cursor:pointer}
+  .chip b{color:var(--orange)}
+  .chip .ua{display:none;color:var(--muted);font-size:15px;margin-left:6px}
+  .chip.show .ua, body.all-ua .chip .ua{display:inline}
+  /* exercises */
+  .q{background:#fff;border-radius:10px;padding:12px 16px;margin-bottom:10px;box-shadow:0 1px 4px rgba(0,0,0,.06);display:flex;align-items:center;gap:12px;flex-wrap:wrap;border:2px solid transparent}
+  .q .n{font-weight:700;color:var(--blue);min-width:26px}
+  .q .txt{flex:1;min-width:260px}
+  .q.ok{border-color:var(--green);background:var(--green-soft)}
+  .q.bad{border-color:var(--red);background:var(--red-soft)}
+  select{font-size:17px;padding:7px 10px;border-radius:8px;border:1px solid #c9c1b6;background:#fff;max-width:100%}
+  .inline-sel{margin:0 4px}
+  .score{font-size:19px;font-weight:700;margin-left:auto;align-self:center}
+  .discuss{background:var(--yellow-soft);border-radius:12px;padding:14px 18px;margin-top:18px;font-size:18px}
+  .discuss b{color:#a4461a}
+  /* builder */
+  .builder{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .pane{background:#fff;border-radius:12px;padding:14px;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+  .pane h4{margin:0 0 10px;font-size:16px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
+  .pbtn{display:inline-block;margin:4px;padding:8px 14px;border-radius:8px;border:2px solid #d6cfc5;background:#fff;font-size:18px;cursor:pointer}
+  .pbtn.pre{border-color:var(--orange)}
+  .pbtn.end{border-color:var(--blue)}
+  .pbtn.sel{background:var(--orange);color:#fff}
+  .made{display:flex;flex-wrap:wrap;gap:8px;min-height:44px}
+  .made .chip{cursor:default;background:var(--green-soft)}
+  .flash{font-size:20px;font-weight:700;min-height:30px;margin:10px 0}
+  .flash.ok{color:var(--green)} .flash.bad{color:var(--red)}
+  .title-slide{text-align:center;padding:50px 10px}
+  .title-slide h2{font-size:44px;color:var(--orange)}
+  .plan{display:inline-block;text-align:left;background:#fff;border-radius:14px;padding:18px 28px;box-shadow:0 2px 8px rgba(0,0,0,.07);font-size:20px;margin-top:16px}
+  .plan li{margin:6px 0}
+  .ex-wrap{display:grid;grid-template-columns:1fr 230px;gap:16px;align-items:start}
+  .bank{background:#fff;border-radius:12px;padding:14px 16px;box-shadow:0 2px 6px rgba(0,0,0,.06);border-top:5px solid var(--orange);position:sticky;top:120px}
+  .bank h4{margin:0 0 10px;font-size:15px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
+  .bank .bw{padding:7px 10px;margin:6px 0;border-radius:8px;background:var(--yellow-soft);font-size:18px;font-weight:600;transition:all .2s}
+  .bank .bw.used{text-decoration:line-through;color:#a9a39a;background:#f1eee9;font-weight:400}
+  @media (max-width:900px){.ex-wrap{grid-template-columns:1fr}.bank{position:static}}
+  /* ===== BOSS ===== */
+  .arena{background:linear-gradient(160deg,#1d2733,#2c3e50);border-radius:16px;padding:20px;color:#fff;position:relative;overflow:hidden}
+  .arena-top{display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:center}
+  .side h3{margin:0 0 6px;font-size:18px;letter-spacing:.5px}
+  .hpbar{height:22px;background:#3c4a58;border-radius:11px;overflow:hidden;border:2px solid #56687a}
+  .hpfill{height:100%;background:linear-gradient(90deg,#e74c3c,#f39c12);transition:width .5s}
+  .hptext{font-size:15px;margin-top:4px;opacity:.85}
+  .boss{font-size:120px;line-height:1;text-align:center;transition:transform .2s;filter:drop-shadow(0 0 18px rgba(46,204,113,.6))}
+  .boss.p2{filter:drop-shadow(0 0 26px rgba(231,76,60,.9));animation:pulse 1.2s infinite}
+  .boss.hit{animation:hit .4s}
+  .boss.dead{transform:scale(0) rotate(180deg);transition:transform .8s}
+  @keyframes hit{0%,100%{transform:translateX(0)}20%{transform:translateX(-18px) rotate(-8deg)}60%{transform:translateX(18px) rotate(8deg)}}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+  .hearts{font-size:30px;letter-spacing:4px;text-align:right}
+  .arena.hurt{animation:hurt .45s}
+  @keyframes hurt{0%,100%{box-shadow:none}50%{box-shadow:inset 0 0 0 9999px rgba(231,76,60,.35)}}
+  .dmg{position:absolute;font-size:42px;font-weight:900;color:#f1c40f;pointer-events:none;animation:float 1s forwards;text-shadow:0 2px 6px #000}
+  @keyframes float{from{opacity:1;transform:translateY(0)}to{opacity:0;transform:translateY(-70px)}}
+  .bossname{text-align:center;font-weight:800;font-size:20px;margin-top:6px;letter-spacing:1px}
+  .qbox{background:#fff;color:var(--ink);border-radius:14px;padding:18px 20px;margin-top:18px}
+  .qmeta{display:flex;justify-content:space-between;font-size:15px;color:var(--muted);margin-bottom:6px}
+  .qtext{font-size:24px;font-weight:700;margin-bottom:14px;min-height:34px}
+  .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .opt{border:2px solid #d6cfc5;background:#faf8f5;border-radius:10px;padding:12px 14px;font-size:19px;text-align:left;cursor:pointer;color:var(--ink)}
+  .opt b{display:inline-block;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;text-align:center;line-height:30px;margin-right:10px;font-size:16px}
+  .opt:hover:not(:disabled){border-color:var(--blue);background:var(--blue-soft)}
+  .opt.right{border-color:var(--green);background:var(--green-soft)}
+  .opt.wrong{border-color:var(--red);background:var(--red-soft)}
+  .opt:disabled{cursor:default}
+  .timer{height:8px;background:#eee;border-radius:4px;overflow:hidden;margin-bottom:12px}
+  .timer div{height:100%;background:var(--blue);width:100%}
+  .bfeed{font-size:20px;font-weight:700;margin-top:12px;min-height:28px}
+  .bctrl{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+  .streak{color:#f39c12;font-weight:800}
+  .bigmsg{text-align:center;padding:24px 10px}
+  .bigmsg h3{font-size:34px;margin:6px 0}
+  .bigmsg p{font-size:20px}
+  .phase-banner{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(192,57,43,.85);font-size:40px;font-weight:900;letter-spacing:2px;z-index:3;animation:fade .3s}
+  @media (max-width:700px){.opts{grid-template-columns:1fr}.boss{font-size:80px}.arena-top{grid-template-columns:1fr}}
+  /* ===== JEOPARDY ===== */
+  .jsetup{background:#fff;border-radius:14px;padding:20px;box-shadow:0 2px 8px rgba(0,0,0,.07)}
+  .jsetup input{font-size:18px;padding:8px 10px;border-radius:8px;border:1px solid #c9c1b6;margin:4px 8px 4px 0;width:200px}
+  .jscores{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+  .jteam{flex:1;min-width:150px;border-radius:12px;padding:10px 14px;color:#fff;text-align:center}
+  .jteam .nm{font-size:17px;font-weight:600}
+  .jteam .pt{font-size:34px;font-weight:900}
+  .jteam.turn{outline:4px solid #f1c40f;outline-offset:2px}
+  .jlayout{display:grid;grid-template-columns:1fr 240px;gap:16px;align-items:start}
+  .jrank{background:#fff;border-radius:12px;padding:14px 16px;box-shadow:0 2px 6px rgba(0,0,0,.06);border-top:5px solid #f1c40f;position:sticky;top:120px}
+  .jrank h4{margin:0 0 10px;font-size:16px}
+  .jrow{display:flex;justify-content:space-between;padding:6px 8px;border-radius:6px;font-size:17px}
+  .jrow.top{background:var(--yellow-soft);font-weight:600}
+  @media (max-width:900px){.jlayout{grid-template-columns:1fr}.jrank{position:static}}
+  .jboard{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+  .jcat{background:#1f3a5f;color:#fff;font-weight:800;text-align:center;padding:12px 6px;border-radius:8px;font-size:16px;display:flex;align-items:center;justify-content:center;min-height:62px}
+  .jcell{background:linear-gradient(160deg,#2f6fa8,#1f4f7d);color:#f1c40f;font-size:30px;font-weight:900;border:none;border-radius:8px;padding:16px 0;cursor:pointer;transition:transform .15s}
+  .jcell:hover:not(:disabled){transform:scale(1.05)}
+  .jcell:disabled{background:#dcd6cd;color:transparent;cursor:default}
+  .jmodal{position:fixed;inset:0;background:rgba(20,30,45,.88);display:none;align-items:center;justify-content:center;z-index:20;padding:20px}
+  .jmodal.open{display:flex}
+  .jcard{background:linear-gradient(160deg,#2f6fa8,#1f3a5f);color:#fff;border-radius:18px;max-width:860px;width:100%;padding:30px;text-align:center;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+  .jcard .cat{font-size:18px;opacity:.85;letter-spacing:1px;text-transform:uppercase}
+  .jcard .qq{font-size:34px;font-weight:800;margin:20px 0;line-height:1.3}
+  .jcard .ans{font-size:26px;color:#f1c40f;font-weight:700;min-height:40px;margin-bottom:16px}
+  .jcard .dd{font-size:40px;font-weight:900;color:#f1c40f;animation:pulse 1s infinite}
+  .jbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:10px}
+  .jbtns .btn{font-size:18px}
+  @media (max-width:700px){.jcell{font-size:20px}.jcat{font-size:12px}.jcard .qq{font-size:24px}}
+  footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e6e0d8;padding:10px 20px;display:flex;justify-content:space-between;align-items:center;z-index:5}
+  footer .btn{min-width:130px}
+  footer .keys{font-size:14px;color:var(--muted)}
+  @media (max-width:700px){.builder{grid-template-columns:1fr}.colloc{grid-template-columns:120px 1fr}h2{font-size:24px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Unit 5. Science and Technology · Vocabulary</h1>
+  <div class="progress" id="progress"></div>
+</header>
+<nav class="dots" id="dots"></nav>
+<main id="main"></main>
+<footer>
+  <button class="btn ghost" id="prev">← Back</button>
+  <span class="keys">Use ← → keys to move between slides</span>
+  <button class="btn primary" id="next">Next →</button>
+</footer>
+
+<script>
+/* ===================== DATA ===================== */
+const discoveries = [
+  {w:"X-ray", d:"radiation that lets you see bones inside the body", ua:"рентгенівське проміння", note:4},
+  {w:"inkjet printer", d:"a printer that sprays tiny drops of ink onto paper", ua:"струменевий принтер", note:5},
+  {w:"co-ordinate geometry", d:"describing a point's position with numbers (x, y, z)", ua:"координатна геометрія", note:3},
+  {w:"vulcanised rubber", d:"rubber made strong and elastic with sulphur and heat", ua:"вулканізована гума", note:2},
+  {w:"safety glass", d:"glass that does not break into sharp pieces", ua:"безпечне (багатошарове) скло", note:6},
+  {w:"antibiotics", d:"medicines that kill bacteria", ua:"антибіотики", note:1}
+];
+const notes = [
+  "Alexander Fleming — grows bacteria in lab — penicillium fungus falls on bacteria — fungus kills them.",
+  "Charles Goodyear — works with raw rubber powder containing sulphur — powder falls onto hot stove — forms tough elastic substance.",
+  "René Descartes — watches insect flying around room — realises he can specify insect's position in 3D space.",
+  "Wilhelm Roentgen — projects light from cathode ray generator onto wall — sees outline of bones of own hand.",
+  "Ichiro Endo, engineer — works with a hot iron and a syringe full of ink — touches syringe with iron — forces ink out.",
+  "Edouard Benedictus — drops glass flask with liquid plastic on floor — flask doesn't break — plastic film holds pieces together."
+];
+const collocations = [
+  {k:"access", v:"an application, a network, an account", ua:"отримати доступ до програми, мережі, акаунта"},
+  {k:"download", v:"a file, an image, a demo version", ua:"завантажити файл, зображення, демоверсію"},
+  {k:"go", v:"online, offline, on holiday", ua:"вийти в мережу, вийти з мережі, поїхати у відпустку"},
+  {k:"mobile", v:"phone, telephony, broadband", ua:"мобільний телефон, мобільний зв'язок, мобільний інтернет"},
+  {k:"silicon", v:"chip, wafer, valley", ua:"кремнієвий чип, кремнієва пластина, Кремнієва долина"}
+];
+const terms = [
+  {w:"3G, 4G", d:"new generations of mobile phone standards that allow advanced services", ua:"покоління мобільного зв'язку"},
+  {w:"GSM", d:"Global System for Mobile communications — a worldwide standard for mobile phones", ua:"світовий стандарт мобільного зв'язку"},
+  {w:"Ethernet", d:"very fast wired networking technology used by companies (LANs, WANs)", ua:"дротова комп'ютерна мережа"},
+  {w:"SaaS", d:"Software as a Service — you use a program online instead of installing it", ua:"програма як послуга (онлайн-сервіс)"},
+  {w:"MPLS", d:"a networking protocol that carries voice, data, video etc.", ua:"протокол передачі різних даних"},
+  {w:"Open source", d:"software that is free for developers and users to use and change", ua:"відкритий код (безкоштовне ПЗ)"},
+  {w:"Wi-Fi", d:"wireless data over a SHORT range (a house, an office)", ua:"бездротовий інтернет на малу відстань"},
+  {w:"Wi-Max", d:"wireless high-speed data over a LARGE area (a city)", ua:"бездротовий інтернет на велику відстань"}
+];
+const wordGroups = [
+  {title:"up- / down-", words:[["up","date","оновлення"],["up","grade","покращення, оновлення версії"],["up","load","вивантажити (в мережу)"],["down","load","завантажити (з мережі)"],["down","time","час простою (коли система не працює)"]]},
+  {title:"e- / tele- / cyber-", words:[["e-","mail","електронна пошта"],["e-","book","електронна книга"],["e-","commerce","інтернет-торгівля"],["e-","crime","злочин в інтернеті"],["tele","working","дистанційна робота"],["tele","conferencing","відеоконференції"],["cyber","space","кіберпростір"],["cyber","crime","кіберзлочинність"]]},
+  {title:"-ware / -band", words:[["hard","ware","«залізо», техніка"],["spy","ware","шпигунська програма"],["ad","ware","рекламна програма"],["broad","band","широкосмуговий інтернет"],["narrow","band","вузькосмуговий зв'язок"],["wave","band","діапазон хвиль"]]},
+  {title:"-cast / -phone / -byte", words:[["broad","cast","трансляція, ефір"],["pod","cast","подкаст"],["news","cast","випуск новин"],["smart","phone","смартфон"],["cell","phone","мобільний телефон"],["head","phones","навушники"],["kilo","byte","кілобайт"],["mega","byte","мегабайт"],["giga","byte","гігабайт"]]}
+];
+const plants = [
+  {w:"hydro power plant", d:"uses the flow of water from a reservoir", ua:"гідроелектростанція (ГЕС)", key:"c"},
+  {w:"solar power plant", d:"uses energy from the sun", ua:"сонячна електростанція", key:"h"},
+  {w:"nuclear power plant", d:"uses uranium as fuel", ua:"атомна електростанція (АЕС)", key:"e"},
+  {w:"wind power plant", d:"uses the natural flow of air", ua:"вітрова електростанція", key:"f"},
+  {w:"gas-fired power plant", d:"burns gas", ua:"газова електростанція", key:"i"},
+  {w:"run-of-river power plant", d:"uses the natural flow of a river (no big reservoir)", ua:"руслова ГЕС", key:"d"},
+  {w:"coal-fired power plant", d:"burns black coal", ua:"вугільна електростанція", key:"a"},
+  {w:"lignite-fired power plant", d:"burns lignite (soft brown coal)", ua:"електростанція на бурому вугіллі", key:"g"},
+  {w:"pump-storage power plant", d:"pumps water uphill to store energy", ua:"гідроакумулювальна станція (ГАЕС)", key:"b"}
+];
+const plantDesc = {
+  a:"a traditional type of power plant which burns a solid, black fossil fuel",
+  b:"a power plant which pumps water back uphill into a reservoir during periods of low demand",
+  c:"a plant which uses the flow of water from a reservoir to generate electricity",
+  d:"a power station utilizing the natural flow of water in a river for generating power",
+  e:"type of power plant that uses uranium as its primary fuel",
+  f:"a power plant which uses the natural flow of air to generate electricity",
+  g:"a fossil fuel power plant which burns a solid, dark brown fuel",
+  h:"a power plant that generates electricity utilizing energy from the sun",
+  i:"a power station which burns gas as its primary fuel"
+};
+
+/* word builder data */
+const builderSets = [
+  {pre:["up","down","e-","tele","cyber"], end:["space","load","book","time","working","crime","grade","mail","conferencing","date","commerce","corns"],
+   valid:["update","upgrade","upload","uptime","download","downgrade","downtime","e-book","e-mail","e-commerce","e-crime","teleworking","teleconferencing","cyberspace","cybercrime"]},
+  {pre:["hard","wave","broad","smart","kilo","ad","pod","cell","i","mega","spy","narrow","news","head","giga"], end:["band","byte","cast","ware","phone"],
+   valid:["hardware","waveband","broadband","broadcast","smartphone","kilobyte","adware","podcast","cellphone","iphone","megabyte","spyware","narrowband","newscast","headphone","gigabyte","headband"]}
+];
+
+/* ===================== HELPERS ===================== */
+const shuffle = a => a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function selectHTML(options, answer){
+  return `<select data-answer="${esc(answer)}"><option value="">— choose —</option>${shuffle(options).map(o=>`<option value="${esc(o)}">${esc(o)}</option>`).join("")}</select>`;
+}
+function bankHTML(id, words){
+  return `<aside class="bank" data-for="${id}"><h4>Words</h4>${words.map(w=>`<div class="bw" data-w="${esc(w)}">${esc(w)}</div>`).join("")}</aside>`;
+}
+function updateBank(id){
+  const bank = document.querySelector(`.bank[data-for="${id}"]`);
+  if(!bank) return;
+  const chosen = [...document.querySelectorAll(`#${id} select`)].map(s=>s.value);
+  bank.querySelectorAll(".bw").forEach(b=>b.classList.toggle("used", chosen.includes(b.dataset.w)));
+}
+document.addEventListener("change", e=>{
+  if(e.target.tagName!=="SELECT") return;
+  const box = e.target.closest("[id^='ex']");
+  if(box) updateBank(box.id);
+});
+function checkBlock(id){
+  const box = document.getElementById(id);
+  const items = box.querySelectorAll(".q");
+  let ok=0;
+  items.forEach(q=>{
+    const sels = q.querySelectorAll("select");
+    let good = true;
+    sels.forEach(s=>{ if(s.value!==s.dataset.answer) good=false; });
+    q.classList.remove("ok","bad");
+    q.classList.add(good?"ok":"bad");
+    if(good) ok++;
+  });
+  box.querySelector(".score").textContent = `Score: ${ok} / ${items.length}`;
+}
+function showAnswers(id){
+  const box = document.getElementById(id);
+  box.querySelectorAll("select").forEach(s=>s.value=s.dataset.answer);
+  checkBlock(id); updateBank(id);
+}
+function resetBlock(id){
+  const box = document.getElementById(id);
+  box.querySelectorAll("select").forEach(s=>s.value="");
+  box.querySelectorAll(".q").forEach(q=>q.classList.remove("ok","bad"));
+  box.querySelector(".score").textContent="";
+  updateBank(id);
+}
+function exToolbar(id){
+  return `<div class="toolbar"><button class="btn primary" onclick="checkBlock('${id}')">✔ Check</button>
+  <button class="btn ghost" onclick="resetBlock('${id}')">↺ Try again</button>
+  <button class="btn warn" onclick="showAnswers('${id}')">Show answers</button><span class="score"></span></div>`;
+}
+const uaToolbar = `<div class="toolbar"><button class="btn ghost" onclick="document.body.classList.toggle('all-ua')">🇺🇦 Show / hide all translations</button></div>`;
+
+/* ===================== SLIDES ===================== */
+const slides = [];
+
+slides.push({type:"title", label:"Start", html:`
+<div class="title-slide">
+  <h2>Unit 5. Science and Technology</h2>
+  <p style="font-size:22px;color:var(--muted)">Vocabulary Builder · pages 126–128</p>
+  <div class="plan"><b>Today's plan:</b>
+    <ol>
+      <li><b>Part 1 — Vocabulary:</b> learn all the new words</li>
+      <li><b>Part 2 — Practice:</b> 7 exercises with these words</li>
+    </ol>
+  </div>
+  <div class="discuss" style="max-width:640px;margin:26px auto 0;text-align:left">
+    <b>Warm-up:</b> What inventions can't you live without? Do you know any inventions that were made by accident?
+  </div>
+</div>`});
+
+/* --- VOCAB --- */
+slides.push({type:"vocab", label:"V1 Discoveries", html:`
+<span class="tag v">Part 1 · Vocabulary · 1/5</span>
+<h2>Accidental discoveries</h2>
+<p class="task">Discoveries that people made by chance. Click a card to see the translation.</p>
+${uaToolbar}
+<div class="grid g3">${discoveries.map(x=>`<div class="card" onclick="this.classList.toggle('show')"><div class="w">${x.w}</div><div class="d">${x.d}</div><div class="ua">${x.ua}</div><div class="hint">click for translation</div></div>`).join("")}</div>
+<div class="discuss"><b>Useful word:</b> <b>accidental discovery</b> — something found by chance, without planning.</div>`});
+
+slides.push({type:"vocab", label:"V2 Collocations", html:`
+<span class="tag v">Part 1 · Vocabulary · 2/5</span>
+<h2>Collocations</h2>
+<p class="task">Words that often go together. Each word on the left goes with all three words on the right. Click a row to see the translation.</p>
+${uaToolbar}
+<div class="colloc">${collocations.map((c,i)=>`<div class="k" onclick="document.getElementById('cv${i}').classList.toggle('show')">${c.k}</div><div class="v" id="cv${i}" onclick="this.classList.toggle('show')">${c.v}<div class="ua">${c.ua}</div><div class="hint">click for translation</div></div>`).join("")}</div>`});
+
+slides.push({type:"vocab", label:"V3 Tech terms", html:`
+<span class="tag v">Part 1 · Vocabulary · 3/5</span>
+<h2>Tech words and abbreviations</h2>
+<p class="task">Study the explanations. Click a card for the translation.</p>
+${uaToolbar}
+<div class="grid g2">${terms.map(x=>`<div class="card blue" onclick="this.classList.toggle('show')"><div class="w">${x.w}</div><div class="d">${x.d}</div><div class="ua">${x.ua}</div><div class="hint">click for translation</div></div>`).join("")}</div>`});
+
+slides.push({type:"vocab", label:"V4 Word building", html:`
+<span class="tag v">Part 1 · Vocabulary · 4/5</span>
+<h2>Word building</h2>
+<p class="task">Many tech words are made of two parts. Click a word to see the translation.</p>
+${uaToolbar}
+${wordGroups.map(g=>`<div class="wb-group"><h3>${g.title}</h3><div class="chips">${g.words.map(w=>`<span class="chip" onclick="this.classList.toggle('show')"><b>${w[0]}</b>${w[1]}<span class="ua">— ${w[2]}</span></span>`).join("")}</div></div>`).join("")}`});
+
+slides.push({type:"vocab", label:"V5 Power plants", html:`
+<span class="tag v">Part 1 · Vocabulary · 5/5</span>
+<h2>Power plants</h2>
+<p class="task">Different ways to produce electricity. Click a card for the translation.</p>
+${uaToolbar}
+<div class="grid g3">${plants.map(x=>`<div class="card green" onclick="this.classList.toggle('show')"><div class="w">${x.w}</div><div class="d">${x.d}</div><div class="ua">${x.ua}</div><div class="hint">click for translation</div></div>`).join("")}</div>
+<div class="discuss"><b>Remember:</b> <b>fossil fuel</b> — coal, gas, oil · <b>reservoir</b> — a big artificial lake · <b>-fired</b> = burns (coal-fired = burns coal)</div>`});
+
+/* --- EXERCISES --- */
+const discOpts = discoveries.map(d=>d.w);
+slides.push({type:"ex", label:"Ex 1", html:`
+<span class="tag e">Part 2 · Practice · 1/7</span>
+<h2>Exercise 1. Accidental discoveries</h2>
+<p class="task">Read the notes. What did each person discover?</p>
+<div class="ex-wrap"><div id="ex1">${exToolbar("ex1")}
+${notes.map((n,i)=>`<div class="q"><span class="n">${i+1}</span><span class="txt">${n}</span>${selectHTML(discOpts, discoveries.find(d=>d.note===i+1).w)}</div>`).join("")}
+</div>${bankHTML("ex1", discOpts)}</div>
+<div class="discuss"><b>Speak:</b> Retell one story in full sentences (Past Simple / Past Continuous). <i>Example: Fleming was growing bacteria when a fungus fell on them.</i></div>`});
+
+const collRight = collocations.map(c=>c.v);
+slides.push({type:"ex", label:"Ex 2", html:`
+<span class="tag e">Part 2 · Practice · 2/7</span>
+<h2>Exercise 2. Collocations</h2>
+<p class="task">Match the word with the set of three words it goes with.</p>
+<div id="ex2">${exToolbar("ex2")}
+${collocations.map((c,i)=>`<div class="q"><span class="n">${"abcde"[i]})</span><span class="txt" style="font-weight:700;font-size:21px">${c.k}</span>${selectHTML(collRight,c.v)}</div>`).join("")}
+</div>`});
+
+const ex3 = [
+  ["Everyone has", "so payphones are becoming redundant.", "a mobile phone"],
+  ["Many internet entrepreneurs from", "in California are now turning their attention to alternative forms of energy.", "Silicon Valley"],
+  ["Before you buy the program, you can", "just to see how you like it.", "download a demo version"],
+  ["With a mobile broadband connection, you can", "anytime and anywhere.", "go online"],
+  ["Internet banking allows users to", "and check their balances.", "access their accounts"],
+  ["How many transistors can you fit onto a", "?", "silicon chip"]
+];
+const ex3opts = ex3.map(x=>x[2]);
+slides.push({type:"ex", label:"Ex 3", html:`
+<span class="tag e">Part 2 · Practice · 3/7</span>
+<h2>Exercise 3. Complete the sentences</h2>
+<p class="task">Use the collocations from Exercise 2.</p>
+<div id="ex3">${exToolbar("ex3")}
+${ex3.map((s,i)=>`<div class="q"><span class="n">${i+1}</span><span class="txt">${s[0]} <span class="inline-sel">${selectHTML(ex3opts,s[2])}</span> ${s[1]}</span></div>`).join("")}
+</div>`});
+
+const termOpts = terms.map(t=>t.w);
+slides.push({type:"ex", label:"Ex 4", html:`
+<span class="tag e">Part 2 · Practice · 4/7</span>
+<h2>Exercise 4. Guess the term</h2>
+<p class="task">Read the explanation. Which word or abbreviation is it?</p>
+<div id="ex4">${exToolbar("ex4")}
+${shuffle(terms).map((t,i)=>`<div class="q"><span class="n">${i+1}</span><span class="txt">${t.d}</span>${selectHTML(termOpts,t.w)}</div>`).join("")}
+</div>
+<div class="discuss"><b>Speak:</b> Which of these technologies do you use every day? What is the difference between Wi-Fi and Wi-Max?</div>`});
+
+slides.push({type:"ex", label:"Ex 5 Builder", html:`
+<span class="tag e">Part 2 · Practice · 5/7</span>
+<h2>Exercise 5. Build the words</h2>
+<p class="task">Click a beginning (orange), then an ending (blue). How many real words can you make?</p>
+<div class="toolbar">
+  <button class="btn ghost" id="setBtn0" onclick="buildSet(0)">Table 1: up-, down-, e-…</button>
+  <button class="btn ghost" id="setBtn1" onclick="buildSet(1)">Table 2: -band, -ware…</button>
+  <button class="btn warn" onclick="revealAll()">Show all words</button>
+  <span class="score" id="bScore"></span>
+</div>
+<div class="builder">
+  <div class="pane"><h4>Beginnings</h4><div id="bPre"></div></div>
+  <div class="pane"><h4>Endings</h4><div id="bEnd"></div></div>
+</div>
+<div class="flash" id="bFlash"></div>
+<div class="pane"><h4>Words you made</h4><div class="made" id="bMade"></div></div>`});
+
+const ex5b = [
+  ["", "is increasing, so more and more people have an office at home and aren't commuting to an office.", "Teleworking"],
+  ["The police are recruiting IT experts to deal with the alarming increase in", ".", "cybercrime"],
+  ["Each memory module contains a", "of RAM, or 1024 megabytes, to be precise.", "gigabyte"],
+  ["Our servers are very reliable, so we have hardly any", ".", "downtime"],
+  ["This anti-virus program scans your PC for", "that threatens your security.", "spyware"],
+  ["Did you buy a full version of the OS or just an", "?", "upgrade"]
+];
+const ex5opts = ex5b.map(x=>x[2]).concat(["broadband","e-commerce","podcast","download"]);
+slides.push({type:"ex", label:"Ex 6 Sentences", html:`
+<span class="tag e">Part 2 · Practice · 6/7</span>
+<h2>Exercise 6. Complete the sentences</h2>
+<p class="task">Use the words you made in Exercise 5. There are extra words!</p>
+<div id="ex6">${exToolbar("ex6")}
+${ex5b.map((s,i)=>`<div class="q"><span class="n">${i+1}</span><span class="txt">${s[0]} <span class="inline-sel">${selectHTML(ex5opts,s[2])}</span> ${s[1]}</span></div>`).join("")}
+</div>`});
+
+const plantOpts = Object.keys(plantDesc).map(k=>plantDesc[k]);
+slides.push({type:"ex", label:"Ex 7 Power plants", html:`
+<span class="tag e">Part 2 · Practice · 7/7</span>
+<h2>Exercise 7. Power plants</h2>
+<p class="task">Match the power plants with their descriptions.</p>
+<div id="ex7">${exToolbar("ex7")}
+${plants.map((p,i)=>`<div class="q"><span class="n">${i+1}</span><span class="txt" style="font-weight:600;flex:0 0 240px;min-width:200px">${p.w}</span>${selectHTML(plantOpts,plantDesc[p.key])}</div>`).join("")}
+</div>
+<div class="discuss"><b>Speak:</b> What types of power plants are there in Ukraine? Which type is the cleanest for the environment? Why?</div>`});
+
+slides.push({type:"boss", label:"⚔ BOSS", html:`
+<span class="tag e" style="background:#2c3e50;color:#fff">Final game</span>
+<h2>Boss Battle: Cyber-Virus Attack!</h2>
+<p class="task">A virus attacked our school network! Answer the questions to destroy it. Write your answer (A, B, C or D) in the chat.</p>
+<div class="arena" id="arena">
+  <div class="arena-top">
+    <div class="side"><h3 id="bName">👾 SPYWARE BUG</h3><div class="hpbar"><div class="hpfill" id="bHp" style="width:100%"></div></div><div class="hptext" id="bHpText"></div></div>
+    <div><div class="boss" id="bossIcon">👾</div></div>
+    <div class="side" style="text-align:right"><h3>🛡 OUR CLASS</h3><div class="hearts" id="hearts"></div><div class="hptext">Streak: <span class="streak" id="streak">0</span> 🔥</div></div>
+  </div>
+  <div class="qbox" id="qbox">
+    <div class="bigmsg">
+      <h3>Ready to fight? ⚔</h3>
+      <p>✔ Correct answer = hit the boss (3 correct in a row = <b>CRITICAL HIT!</b>)<br>✘ Wrong answer or no time = the boss hits us (−1 ❤)<br>Half-way, the boss becomes stronger…</p>
+      <button class="btn warn" style="font-size:22px;padding:14px 30px" onclick="bossStart()">START BATTLE</button>
+    </div>
+  </div>
+</div>`});
+
+slides.push({type:"jeopardy", label:"🎯 Jeopardy", html:`
+<span class="tag e" style="background:#1f3a5f;color:#fff">Final game 2</span>
+<h2>Tech Jeopardy</h2>
+<p class="task">Choose a category and points. The first student to write the correct answer in the chat gets the points!</p>
+<div id="jRoot"></div>
+<div class="jmodal" id="jModal"><div class="jcard" id="jCard"></div></div>`});
+
+slides.push({type:"title", label:"Finish", html:`
+<div class="title-slide">
+  <h2>Well done! 🎉</h2>
+  <div class="plan">
+    <b>Let's check:</b>
+    <ul>
+      <li>Name 3 new words you remember from today.</li>
+      <li>What's the difference between <i>upload</i> and <i>download</i>?</li>
+      <li>Which power plant uses uranium?</li>
+    </ul>
+  </div>
+</div>`});
+
+/* ===================== RENDER + NAV ===================== */
+const main = document.getElementById("main"), dots = document.getElementById("dots");
+slides.forEach((s,i)=>{
+  const d = document.createElement("section"); d.className="slide"; d.innerHTML=s.html; main.appendChild(d);
+  const b = document.createElement("button"); b.textContent=s.label; b.className = s.type==="vocab"?"vocab":s.type==="ex"?"ex":"";
+  if(s.type==="boss"||s.type==="jeopardy"){ b.style.background="#2c3e50"; b.style.color="#fff"; }
+  b.onclick=()=>go(i); dots.appendChild(b);
+});
+let cur=0;
+function go(i){
+  cur=Math.max(0,Math.min(slides.length-1,i));
+  document.querySelectorAll(".slide").forEach((el,k)=>el.classList.toggle("active",k===cur));
+  dots.querySelectorAll("button").forEach((el,k)=>el.classList.toggle("active",k===cur));
+  document.getElementById("progress").textContent = `Slide ${cur+1} / ${slides.length}`;
+  document.getElementById("prev").disabled = cur===0;
+  document.getElementById("next").textContent = cur===slides.length-1 ? "Finish ✓" : "Next →";
+  window.scrollTo(0,0);
+}
+document.getElementById("prev").onclick=()=>go(cur-1);
+document.getElementById("next").onclick=()=>go(cur+1);
+document.addEventListener("keydown",e=>{
+  if(e.target.tagName==="SELECT"||e.target.tagName==="INPUT") return;
+  if(document.querySelector(".jmodal.open")) return;
+  if(e.key==="ArrowRight") go(cur+1);
+  if(e.key==="ArrowLeft") go(cur-1);
+});
+
+/* ===================== WORD BUILDER ===================== */
+let bSet=0, bPre=null, found=[[],[]];
+const norm = s => s.replace(/-/g,"").toLowerCase();
+const display = (p,e) => (p.endsWith("-") ? p+e : p+e);
+function buildSet(n){
+  bSet=n; bPre=null;
+  const s=builderSets[n];
+  document.getElementById("setBtn0").className = "btn " + (n===0?"primary":"ghost");
+  document.getElementById("setBtn1").className = "btn " + (n===1?"primary":"ghost");
+  document.getElementById("bPre").innerHTML = s.pre.map(p=>`<button class="pbtn pre" data-p="${p}">${p}${p.endsWith("-")?"":"-"}</button>`).join("");
+  document.getElementById("bEnd").innerHTML = s.end.map(e=>`<button class="pbtn end" data-e="${e}">-${e}</button>`).join("");
+  document.querySelectorAll("#bPre .pbtn").forEach(b=>b.onclick=()=>{
+    bPre=b.dataset.p; document.querySelectorAll("#bPre .pbtn").forEach(x=>x.classList.toggle("sel",x===b));
+  });
+  document.querySelectorAll("#bEnd .pbtn").forEach(b=>b.onclick=()=>tryWord(b.dataset.e));
+  document.getElementById("bFlash").textContent=""; renderMade();
+}
+function tryWord(end){
+  const f=document.getElementById("bFlash");
+  if(!bPre){ f.className="flash bad"; f.textContent="First choose a beginning (orange)!"; return; }
+  const w = display(bPre,end);
+  const ok = builderSets[bSet].valid.some(v=>norm(v)===norm(w));
+  if(ok){
+    if(!found[bSet].includes(w)) found[bSet].push(w);
+    f.className="flash ok"; f.textContent=`✔ ${w} — great!`;
+  } else { f.className="flash bad"; f.textContent=`✘ "${w}" — not a word. Try again!`; }
+  bPre=null; document.querySelectorAll("#bPre .pbtn").forEach(x=>x.classList.remove("sel"));
+  renderMade();
+}
+function renderMade(){
+  document.getElementById("bMade").innerHTML = found[bSet].map(w=>`<span class="chip">${w}</span>`).join("") || `<span style="color:var(--muted)">No words yet…</span>`;
+  document.getElementById("bScore").textContent = `Found: ${found[bSet].length} / ${builderSets[bSet].valid.length}`;
+}
+function revealAll(){
+  found[bSet] = builderSets[bSet].valid.map(v=>v==="iphone"?"iPhone":v);
+  document.getElementById("bFlash").className="flash ok";
+  document.getElementById("bFlash").textContent="All possible words:";
+  renderMade();
+}
+
+/* ===================== BOSS BATTLE ===================== */
+const pick = (arr,n) => shuffle(arr).slice(0,n);
+function mcq(q, correct, pool, phase, extra){
+  const wrong = pick([...new Set(pool)].filter(x=>x!==correct), 3);
+  return {q, correct, opts:shuffle([correct,...wrong]), phase, extra:extra||""};
+}
+function buildQuestions(){
+  const vocab = [
+    ...discoveries.map(x=>({w:x.w,ua:x.ua,d:x.d})),
+    ...terms.map(x=>({w:x.w,ua:x.ua,d:x.d})),
+    ...plants.map(x=>({w:x.w,ua:x.ua,d:x.d})),
+    ...wordGroups.flatMap(g=>g.words.map(w=>({w:(w[0]+w[1]),ua:w[2]})))
+  ];
+  const uaPool = vocab.map(v=>v.ua), wPool = vocab.map(v=>v.w);
+  const p1=[], p2=[];
+  // Phase 1: meaning, definitions, collocations, word parts
+  vocab.forEach(v=>p1.push(mcq(`What does «${v.w}» mean?`, v.ua, uaPool, 1)));
+  [...discoveries,...terms,...plants].forEach(v=>p1.push(mcq(`Which word is it? <br><span style="font-weight:400">“${v.d}”</span>`, v.w, wPool.filter(x=>!x.includes("-")||x.length>3), 1)));
+  collocations.forEach(c=>p1.push(mcq(`Which word goes with ALL three: <i>${c.v}</i>?`, c.k, collocations.map(x=>x.k), 1)));
+  wordGroups.slice(2).forEach(g=>g.words.forEach(w=>{
+    const ends = ["ware","band","cast","phone","phones","byte"].filter(e=>e!==w[1] && !(w[1]==="phones"&&e==="phone") && !(w[1]==="phone"&&e==="phones"));
+    p1.push(mcq(`Complete the word: <b>${w[0]} + ____</b>`, w[1], [w[1],...ends], 1));
+  }));
+  // Phase 2: sentences, UA→EN, who discovered, fake word
+  ex3.forEach(x=>p2.push(mcq(`${x[0]} ______ ${x[1]}`, x[2], ex3.map(y=>y[2]), 2)));
+  ex5b.forEach(x=>p2.push(mcq(`${x[0]} ______ ${x[1]}`, x[2], ex5opts, 2)));
+  vocab.forEach(v=>p2.push(mcq(`How do you say «${v.ua}» in English?`, v.w, wPool, 2)));
+  const names = ["Alexander Fleming","Charles Goodyear","René Descartes","Wilhelm Roentgen","Ichiro Endo","Edouard Benedictus"];
+  discoveries.forEach(d=>p2.push(mcq(`Who discovered <b>${d.w}</b> by accident?`, names[d.note-1], names, 2)));
+  p2.push({q:"Which word is NOT a real word?", correct:"cybercorns", opts:shuffle(["cybercorns","cyberspace","teleworking","downtime"]), phase:2});
+  p2.push({q:"Wireless internet for a whole CITY is…", correct:"Wi-Max", opts:shuffle(["Wi-Max","Wi-Fi","Ethernet","GSM"]), phase:2});
+  p2.push({q:"Which power plant uses <b>uranium</b>?", correct:"nuclear power plant", opts:shuffle(["nuclear power plant","lignite-fired power plant","gas-fired power plant","pump-storage power plant"]), phase:2});
+  return {p1:shuffle(p1), p2:shuffle(p2)};
+}
+
+const B = {maxHp:300, hp:300, hearts:5, maxHearts:5, streak:0, phase:1, q:null, qs:null, num:0, timer:null, timeLeft:0, locked:false};
+let audioCtx=null;
+function beep(freq,dur,type){
+  try{
+    audioCtx = audioCtx || new (window.AudioContext||window.webkitAudioContext)();
+    const o=audioCtx.createOscillator(), g=audioCtx.createGain();
+    o.type=type||"square"; o.frequency.value=freq; g.gain.value=.06;
+    o.connect(g); g.connect(audioCtx.destination); o.start();
+    g.gain.exponentialRampToValueAtTime(.0001, audioCtx.currentTime+dur); o.stop(audioCtx.currentTime+dur);
+  }catch(e){}
+}
+function bossStart(){
+  Object.assign(B,{hp:B.maxHp, hearts:B.maxHearts, streak:0, phase:1, num:0, locked:false, qs:B.qs||buildQuestions(), battle:(B.battle||0)+1});
+  const icon=document.getElementById("bossIcon");
+  icon.className="boss"; icon.textContent="👾";
+  document.getElementById("bName").textContent="👾 SPYWARE BUG";
+  bossRender(); bossNext();
+}
+function bossRender(){
+  document.getElementById("bHp").style.width = (B.hp/B.maxHp*100)+"%";
+  document.getElementById("bHpText").textContent = `HP: ${B.hp} / ${B.maxHp}`;
+  document.getElementById("hearts").textContent = "❤".repeat(B.hearts) + "🖤".repeat(B.maxHearts-B.hearts);
+  document.getElementById("streak").textContent = B.streak;
+}
+function bossNext(){
+  const pool = B.phase===1 ? B.qs.p1 : B.qs.p2;
+  if(!pool.length){ B.qs = buildQuestions(); return bossNext(); }
+  B.q = pool.shift(); B.num++; B.locked=false;
+  const time = B.phase===1 ? 30 : 25;
+  document.getElementById("qbox").innerHTML = `
+    <div class="qmeta"><span>Battle ${B.battle} · Question ${B.num} · ${B.phase===1?"Phase 1":"Phase 2 — BOSS IS ANGRY!"}</span><span id="tLeft">${time}s</span></div>
+    <div class="timer"><div id="tBar"></div></div>
+    <div class="qtext">${B.q.q}</div>
+    <div class="opts">${B.q.opts.map((o,i)=>`<button class="opt" data-v="${esc(o)}" onclick="bossAnswer(this.dataset.v)"><b>${"ABCD"[i]}</b>${esc(o)}</button>`).join("")}</div>
+    <div class="bfeed" id="bFeed"></div>
+    <div class="bctrl"><button class="btn ghost" id="pauseBtn" onclick="bossPause()">⏸ Pause timer</button></div>`;
+  B.timeLeft=time; B.total=time; clearInterval(B.timer); B.paused=false;
+  B.timer=setInterval(()=>{
+    if(B.paused) return;
+    B.timeLeft--; 
+    const t=document.getElementById("tLeft"), bar=document.getElementById("tBar");
+    if(t){ t.textContent=B.timeLeft+"s"; bar.style.width=(B.timeLeft/B.total*100)+"%"; bar.style.background = B.timeLeft<=5?"var(--red)":"var(--blue)"; }
+    if(B.timeLeft<=0){ clearInterval(B.timer); bossAnswer(null); }
+  },1000);
+}
+function bossPause(){
+  B.paused=!B.paused;
+  const b=document.getElementById("pauseBtn"); if(b) b.textContent = B.paused?"▶ Resume timer":"⏸ Pause timer";
+}
+function floatText(txt,color){
+  const a=document.getElementById("arena"), d=document.createElement("div");
+  d.className="dmg"; d.textContent=txt; d.style.color=color||"#f1c40f";
+  d.style.left=(35+Math.random()*20)+"%"; d.style.top="40px"; a.appendChild(d); setTimeout(()=>d.remove(),1000);
+}
+function bossAnswer(v){
+  if(B.locked) return; B.locked=true; clearInterval(B.timer);
+  const ok = v===B.q.correct;
+  document.querySelectorAll("#qbox .opt").forEach(b=>{
+    b.disabled=true;
+    if(b.dataset.v===B.q.correct) b.classList.add("right");
+    else if(b.dataset.v===v) b.classList.add("wrong");
+  });
+  const fb=document.getElementById("bFeed"), icon=document.getElementById("bossIcon");
+  if(ok){
+    B.streak++;
+    const crit = B.streak>=3;
+    const dmg = crit ? 40 : 25;
+    B.hp=Math.max(0,B.hp-dmg);
+    icon.classList.remove("hit"); void icon.offsetWidth; icon.classList.add("hit");
+    floatText(crit?`CRITICAL −${dmg}!`:`−${dmg}`);
+    fb.style.color="var(--green)"; fb.textContent = crit ? `🔥 CRITICAL HIT! Correct: ${B.q.correct}` : `✔ Correct! The boss loses ${dmg} HP.`;
+    beep(crit?880:660,.15); setTimeout(()=>beep(990,.15),120);
+  } else {
+    B.streak=0; B.hearts--;
+    const a=document.getElementById("arena"); a.classList.remove("hurt"); void a.offsetWidth; a.classList.add("hurt");
+    floatText("−1 ❤","#e74c3c");
+    fb.style.color="var(--red)"; fb.innerHTML = (v===null?"⏰ Time is up! ":"✘ Wrong! ") + `The correct answer: <b>${esc(B.q.correct)}</b>`;
+    beep(160,.35,"sawtooth");
+  }
+  bossRender();
+  const ctrl=document.querySelector("#qbox .bctrl");
+  if(B.hp<=0) return setTimeout(bossWin,900);
+  if(B.hearts<=0) return setTimeout(bossLose,900);
+  if(B.phase===1 && B.hp<=B.maxHp/2){
+    ctrl.innerHTML=`<button class="btn warn" onclick="bossPhase2()">Next →</button>`;
+  } else {
+    ctrl.innerHTML=`<button class="btn primary" onclick="bossNext()">Next question →</button>`;
+  }
+}
+function bossPhase2(){
+  B.phase=2;
+  const icon=document.getElementById("bossIcon");
+  icon.textContent="🦠"; icon.classList.add("p2");
+  document.getElementById("bName").textContent="🦠 MEGA CYBER-VIRUS";
+  const a=document.getElementById("arena"), ban=document.createElement("div");
+  ban.className="phase-banner"; ban.innerHTML="⚠ THE BOSS EVOLVED! ⚠<br><span style='font-size:22px;font-weight:600'>Harder questions · less time</span>";
+  a.appendChild(ban); beep(120,.6,"sawtooth");
+  setTimeout(()=>{ban.remove(); bossNext();},2200);
+}
+function bossWin(){
+  const icon=document.getElementById("bossIcon"); icon.classList.remove("p2"); icon.classList.add("dead");
+  [523,659,784,1046].forEach((f,i)=>setTimeout(()=>beep(f,.2,"triangle"),i*150));
+  document.getElementById("qbox").innerHTML=`<div class="bigmsg"><h3>🏆 VICTORY! 🏆</h3>
+  <p>You destroyed the virus in <b>${B.num}</b> questions with <b>${B.hearts}</b> ❤ left!<br>Our school network is safe. Great job, class!</p>
+  <button class="btn primary" onclick="bossStart()">Play again</button></div>`;
+}
+function bossLose(){
+  beep(200,.3,"sawtooth"); setTimeout(()=>beep(120,.6,"sawtooth"),250);
+  document.getElementById("qbox").innerHTML=`<div class="bigmsg"><h3>💀 GAME OVER</h3>
+  <p>The virus took over the network… It had <b>${B.hp}</b> HP left.<br>Revise the words and try again!</p>
+  <button class="btn warn" onclick="bossStart()">Try again</button></div>`;
+}
+document.addEventListener("keydown",e=>{
+  if(slides[cur].type!=="boss" || B.locked || !B.q) return;
+  const i = "abcd".indexOf(e.key.toLowerCase()); const j = "1234".indexOf(e.key);
+  const k = i>=0?i:j; if(k<0) return;
+  const btn=document.querySelectorAll("#qbox .opt")[k]; if(btn) btn.click();
+});
+
+/* ===================== JEOPARDY ===================== */
+const jCats = [
+  {name:"Discoveries", qs:[
+    ["Which medicine did Alexander Fleming discover by accident?","antibiotics (penicillin)"],
+    ["What did Roentgen see on the wall? What did he discover?","the bones of his own hand → the X-ray"],
+    ["Goodyear's rubber powder fell onto a hot stove. What did he discover?","vulcanised rubber"],
+    ["Which invention came from a hot iron and a syringe full of ink?","the inkjet printer"],
+    ["Why doesn't safety glass break into sharp pieces?","a thin plastic film holds the pieces together"]]},
+  {name:"Collocations", qs:[
+    ["go ______ = connect to the internet","go online"],
+    ["Where in California are many famous tech companies?","Silicon Valley"],
+    ["Before you buy a program, you can download a ______ .","a demo version"],
+    ["Name THREE words that go with «access».","an application, a network, an account"],
+    ["Name THREE words that go with «mobile».","phone, telephony, broadband"]]},
+  {name:"Tech terms", qs:[
+    ["Wireless internet in your house or office.","Wi-Fi"],
+    ["What does SaaS stand for?","Software as a Service"],
+    ["Software that is free for everyone to use and change.","open source"],
+    ["What is the difference between Wi-Fi and Wi-Max?","Wi-Fi — short range (a house); Wi-Max — large area (a city)"],
+    ["What does GSM stand for?","Global System for Mobile communications"]]},
+  {name:"Word building", qs:[
+    ["The opposite of «upload».","download"],
+    ["A program that secretly watches what you do on your computer.","spyware"],
+    ["1024 megabytes = 1 ______","gigabyte"],
+    ["Working from home using the internet and phone.","teleworking"],
+    ["The time when a computer system is not working.","downtime"]]},
+  {name:"Power plants", qs:[
+    ["A power plant that uses energy from the sun.","a solar power plant"],
+    ["Which power plant uses uranium?","a nuclear power plant"],
+    ["What is lignite?","soft, dark brown coal"],
+    ["What is the difference between a hydro and a run-of-river power plant?","hydro uses water from a reservoir; run-of-river uses the natural flow of a river"],
+    ["How does a pump-storage power plant work?","it pumps water uphill into a reservoir when demand is low and uses it later to make electricity"]]}
+];
+const J={players:[], used:new Set(), dd:null, open:null, resetArm:false};
+function jStart(){
+  J.players=[]; J.used=new Set(); J.resetArm=false;
+  J.dd = `${Math.floor(Math.random()*5)}-${1+Math.floor(Math.random()*4)}`;
+  jBoard();
+}
+function jRanking(){
+  const list=[...J.players].sort((a,b)=>b.pts-a.pts);
+  const medals=["🥇","🥈","🥉"];
+  return list.length ? list.map((p,i)=>`<div class="jrow ${i<3?"top":""}"><span>${medals[i]||(i+1)+"."} ${esc(p.name)}</span><b>${p.pts}</b></div>`).join("")
+    : `<div style="color:var(--muted);font-size:16px">No points yet. The first student to answer correctly in the chat gets the points!</div>`;
+}
+function jBoard(){
+  const done = J.used.size===25;
+  document.getElementById("jRoot").innerHTML = `
+    <div class="jlayout">
+      <div>${done ? jWinnerHTML() : `<div class="jboard">${jCats.map(c=>`<div class="jcat">${c.name}</div>`).join("")}
+        ${[0,1,2,3,4].map(r=>jCats.map((c,ci)=>`<button class="jcell" ${J.used.has(ci+"-"+r)?"disabled":""} onclick="jOpen(${ci},${r})">${(r+1)*100}</button>`).join("")).join("")}</div>`}
+        <div class="toolbar" style="margin-top:14px"><button class="btn ghost" id="jResetBtn" onclick="jReset()">↺ New game</button></div>
+      </div>
+      <aside class="jrank"><h4>🏆 Leaderboard</h4>${jRanking()}</aside>
+    </div>`;
+}
+function jReset(){
+  if(J.used.size===0||J.used.size===25||J.resetArm) return jStart();
+  J.resetArm=true; document.getElementById("jResetBtn").textContent="Click again to restart";
+}
+function jWinnerHTML(){
+  const list=[...J.players].sort((a,b)=>b.pts-a.pts);
+  [523,659,784,1046].forEach((f,i)=>setTimeout(()=>beep(f,.2,"triangle"),i*150));
+  if(!list.length) return `<div class="bigmsg" style="background:#fff;border-radius:14px"><h3>Game over!</h3></div>`;
+  const max=list[0].pts, win=list.filter(p=>p.pts===max).map(p=>esc(p.name)).join(" & ");
+  return `<div class="bigmsg" style="background:#fff;border-radius:14px"><h3>🏆 ${win} ${win.includes("&")?"win":"wins"}!</h3><p>${max} points. Great game, everyone!</p></div>`;
+}
+function jOpen(ci,r){
+  J.resetArm=false;
+  const key=ci+"-"+r; J.open={ci,r,key,pts:(r+1)*100*(key===J.dd?2:1)};
+  const [q]=jCats[ci].qs[r];
+  const card=document.getElementById("jCard");
+  const body=`<div class="cat">${jCats[ci].name} · ${J.open.pts} points</div>
+    <div class="qq">${q}</div><div style="font-size:18px;opacity:.85">✍ Write your answer in the chat — the first correct answer wins!</div><div class="ans" id="jAns"></div>
+    <div class="jbtns" id="jBtns"><button class="btn warn" onclick="jReveal()">Show answer</button></div>`;
+  if(key===J.dd){
+    card.innerHTML=`<div class="dd">⭐ DOUBLE! ⭐</div><p style="font-size:22px">This question gives <b>${J.open.pts}</b> points!</p><button class="btn warn" onclick="document.getElementById('jCard').innerHTML=window._jBody">Show the question</button>`;
+    window._jBody=body; beep(880,.2,"triangle"); setTimeout(()=>beep(1175,.3,"triangle"),180);
+  } else card.innerHTML=body;
+  document.getElementById("jModal").classList.add("open");
+}
+function jReveal(){
+  const [,a]=jCats[J.open.ci].qs[J.open.r];
+  document.getElementById("jAns").textContent="✔ "+a;
+  const known=[...J.players].sort((x,y)=>x.name.localeCompare(y.name));
+  document.getElementById("jBtns").innerHTML = `
+    <div style="width:100%;font-size:17px;opacity:.9">Who answered first? Type the name or click it:</div>
+    <div style="width:100%;display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+      <input id="jName" list="jNamesList" placeholder="Student's name" style="font-size:20px;padding:9px 12px;border-radius:8px;border:none;width:260px">
+      <datalist id="jNamesList">${known.map(p=>`<option value="${esc(p.name)}">`).join("")}</datalist>
+      <button class="btn warn" onclick="jAwardName(document.getElementById('jName').value)">+${J.open.pts}</button>
+      <button class="btn ghost" onclick="jAwardName('')">Nobody</button>
+    </div>
+    ${known.length?`<div style="width:100%;display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:6px">${known.map(p=>`<button class="btn" style="background:rgba(255,255,255,.15);color:#fff;font-size:16px;padding:6px 12px" data-n="${esc(p.name)}" onclick="jAwardName(this.dataset.n)">${esc(p.name)}</button>`).join("")}</div>`:""}`;
+  const inp=document.getElementById("jName"); inp.focus();
+  inp.addEventListener("keydown",e=>{ if(e.key==="Enter") jAwardName(inp.value); });
+}
+function jAwardName(name){
+  name=(name||"").trim();
+  if(name){
+    let p=J.players.find(x=>x.name.toLowerCase()===name.toLowerCase());
+    if(!p){ p={name, pts:0}; J.players.push(p); }
+    p.pts+=J.open.pts; beep(660,.12); setTimeout(()=>beep(990,.15),110);
+  } else beep(200,.25,"sawtooth");
+  J.used.add(J.open.key); J.open=null;
+  document.getElementById("jModal").classList.remove("open");
+  jBoard();
+}
+jStart();
+
+buildSet(0);
+go(0);
+</script>
+</body>
+</html>
